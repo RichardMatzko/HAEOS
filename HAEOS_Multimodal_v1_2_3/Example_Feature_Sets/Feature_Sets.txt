@@ -1,0 +1,67 @@
+feature_sets:
+  survival_deduplicated_engineered:
+    features:
+      - Age
+      - age_gt60
+      - age_gt65
+      - Stage
+      - stage_bin
+      - LDH
+      - ECOG PS
+      - EN
+      - IPI_Score
+      - IPI_Score_Binned
+      - IPI Risk Group (4 Class)
+      - HANS
+      - MYC_IHC_pct
+      - MYC_IHC_pos
+      - BCL2_IHC_pct
+      - BCL2_IHC_pos
+      - BCL6_IHC_pct
+      - BCL6_IHC_pos
+      - CD10_IHC
+      - MUM1_IHC
+      - double_expressor
+      - MYC_FISH
+      - BCL2_FISH
+      - BCL6_FISH
+      - double_hit
+
+  stage_no_leakage:
+    features:
+      - HANS
+      - Age
+      - age_gt60
+      - age_gt65
+      - LDH
+      - ECOG PS
+      - ECOG_Binary_Classes
+      - MYC_IHC_pct
+      - MYC_IHC_pos
+      - BCL2_IHC_pct
+      - BCL2_IHC_pos
+      - BCL6_IHC_pct
+      - BCL6_IHC_pos
+      - CD10_IHC
+      - MUM1_IHC
+      - double_expressor
+      - MYC_FISH
+      - BCL2_FISH
+      - BCL6_FISH
+      - double_hit
+
+  os8_best_features:
+    target: os_ge_8yr_class
+    features:
+      - Age
+      - MUM1_IHC
+      - MYC_FISH
+      - Stage
+
+  pfs6_rf_sfs_4_features_parsimonious:
+    target: pfs_ge_6yr_duration_class
+    features:
+      - IPI Risk Group (4 Class)
+      - age_gt65
+      - BCL6_FISH
+      - double_expressor

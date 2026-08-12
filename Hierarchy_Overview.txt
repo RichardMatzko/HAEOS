@@ -1,0 +1,26 @@
+HAEOS GitHub repository
+│
+├── HAEOS_Multimodal_v1_2_3/
+│
+└── HAEOS_For_STAMP/
+    │
+    └── pathology_pipelines/
+        │
+        ├── data/
+        │   │
+        │   └── DLBCL-Morphology_v1_FINAL/
+        │       ├── clinical_for_stamp.csv
+        │       ├── slides_for_stamp.csv
+        │       ├── targets.json
+        │       └── FINAL_FEATURE_ENGINEERING_4.py
+        │
+        └── STAMP/
+            │
+            └── .experiments/
+                ├── run_all_pending_experiments.sh
+                ├── run_all_pending_heatmap_configs.sh
+                ├── HAEOS-GUI_26.py
+                ├── HAEOS-GUI-Preprocessing_2.py
+                │
+                └── .pending_preprocessing_configs/
+                    └── run_all_pending_preprocessing.sh
