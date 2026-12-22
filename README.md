@@ -27,7 +27,7 @@ A simplified operational process is as follows assuming your dataset is configur
 | Script | Purpose |
 | --- | --- |
 | `HAEOS-GUI-Preprocessing_2.py` | Feature extraction configuration GUI |
-| `HAEOS-GUI_26.py` | Experiment configuration, orchestration and results inspection GUI |
+| `HAEOS-GUI_26.py` | Experiment configuration and results inspection GUI |
 | `FINAL_FEATURE_ENGINEERING_4.py` | Clinical data preparation and target engineering for the DLBCL-Morphology case study |
 
 These scripts were originally used with native Windows Python. Linux portability primarily requires adjustment of default directory paths, directory-opening commands and, where applicable, OpenSlide library configuration.
