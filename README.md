@@ -1,6 +1,6 @@
 # HAEOS
 
-Histopathology AI Experiment Orchestration System (HAEOS) with GUI components for combinatorial STAMP-based experimentation on Whole Slide Images via configuration file automation and execution Bash scripts, along with a standalone multimodal clinical-image HAEOS-Multimodal platform. HAEOS was developed for research use, and is not validated for clinical deployment. Those wishing to explore validation routes through regulatory authorization can begin by evaluating our associated review on the matter at [https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1863382/full](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1863382/full).
+Histopathology AI Experiment Orchestration System (HAEOS) with GUI components for combinatorial STAMP-based experimentation on Whole Slide Images (WSI) via configuration file automation and execution Bash scripts, along with a standalone multimodal clinical-image HAEOS-Multimodal platform. HAEOS was developed for research use, and is not validated for clinical deployment. Those wishing to explore validation routes through regulatory authorization can begin by evaluating our associated review on the matter at [https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1863382/full](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1863382/full).
 
 ## Software components and platform compatibility
 
@@ -54,6 +54,8 @@ These Bash scripts operate within the STAMP environment and can be used in WSL2 
 | `Module_Multimodal_Runner.py` | Model training and experiment execution |
 
 HAEOS-Multimodal is independent of STAMP for downstream modelling and supports both native and WSL execution backends. Native Windows execution does not require WSL2.
+
+While HAEOS-Multimodal possesses these advantages, as well as providing multimodal WSI and structured feature fusion, WSI feature extraction must still be performed via a framework such as STAMP, which HAEOS_For_STAMP can facilitate.
 
 ## Installation and requirements
 
