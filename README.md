@@ -268,6 +268,6 @@ The supplied `clinical_for_stamp.csv` and `slides_for_stamp.csv` files are deriv
 
 These data files are subject to the original dataset's [CC BY-NC 4.0 licence](https://creativecommons.org/licenses/by-nc/4.0/) and [TCIA Data Usage Policies and Restrictions](https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/), rather than the MIT software licence.
 
-Source dataset: Fernandez-Pol et al. (2022), DLBCL-Morphology, Version 1, The Cancer Imaging Archive. https://doi.org/10.7937/NVA3-N783
+Fernandez-Pol, S., Natkunam, Y., Vrabac, D., Rojansky, R., Advani, R., Rajpurkar, P., S, & Ng, Andrew Y. (2022). H&E and immunohistochemical stain images of 209 cases of diffuse large B-cell lymphoma linked with cytogenetic features and clinical outcomes (Version 1) [Data set]. The Cancer Imaging Archive. https://doi.org/10.7937/NVA3-N783
 
 Please use the full dataset citation provided on the original TCIA collection page.
