@@ -198,7 +198,9 @@ The following core dependencies were identified from the source code and are inc
 | PyYAML | 6.0.3 | 6.0.3 |
 | OpenPyXL | 3.1.5 | 3.1.5 |
 
-Python with Tkinter is required for the GUI. OpenPyXL supports XLSX input; legacy XLS input requires a suitable additional reader, such as xlrd.
+Python with Tkinter is required for the GUI.
+
+HAEOS-Multimodal experiments were most likely executed using the native Windows Python backend, which is the default execution mode. WSL2 is also supported as an alternative backend. Consequently, [requirements-Windows-Python310.txt](https://github.com/RichardMatzko/HAEOS/blob/main/requirements-Windows-Python310.txt) contains the likely requirements as executed in the corresponding study.
 
 ### Native Windows installation (no WSL required)
 
