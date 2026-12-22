@@ -23,7 +23,7 @@ HAEOS_For_STAMP directory requires the installation of STAMP (https://github.com
 A simplified operational process is as follows assuming your dataset is configured as per STAMP documentation as demonstrated in https://github.com/RichardMatzko/HAEOS/tree/main/HAEOS_For_STAMP/pathology_pipelines/data/DLBCL-Morphology_v1_FINAL and with STAMP in the location of the STAMP folder in HAEOS:
 
 - Create feature extraction configurations via HAEOS-GUI-Preprocessing_2.py.
-- Extract features by running run_all_pending_preprocessing.sh within the STAMP environment (depending on how many extraction configurations your choose and dataset size, this can take anywhere from minutes to weeks, and future iterations can consider parallelizing this process, although the process is resumable).
+- Extract features by running run_all_pending_preprocessing.sh within the STAMP environment (depending on how many extraction configurations you choose and dataset size, this can take anywhere from minutes to weeks, and future iterations can consider parallelizing this process, although the process is resumable).
 - Design your AI experiments and create the configuration files via HAEOS-GUI_26.py.
 - Run all AI experimental configurations by running run_all_pending_experiments.sh in the STAMP environment (again, completion time will be variable depending on how many configurations were created, and parallelization may be desirable here in the future, incomplete experiments will be rerun if previously cancelled or failed).
 - View the outcomes of the experiments by either navigating the output directories (note that in the future more parsimonious and shorter directory hierarchies could be considered) or by refreshing the experimental results panel of HAEOS-GUI_26.py.
