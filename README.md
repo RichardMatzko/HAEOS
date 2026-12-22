@@ -226,6 +226,7 @@ Launch the GUI:
 ```powershell
 .\.venv\Scripts\python.exe HAEOS_Multimodal_GUI.py
 ```
+or via your preferred IDE (such as Visual Studio Code).
 
 Select the `native` execution backend (the default). The experiment runner uses the same Python interpreter as the GUI.
 
