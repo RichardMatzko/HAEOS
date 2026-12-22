@@ -200,7 +200,7 @@ The following core dependencies were identified from the source code and are inc
 
 Python with Tkinter is required for the GUI.
 
-HAEOS-Multimodal experiments were most likely executed using the native Windows Python backend, which is the default execution mode. WSL2 is also supported as an alternative backend. Consequently, [requirements-Windows-Python310.txt](https://github.com/RichardMatzko/HAEOS/blob/main/requirements-Windows-Python310.txt) contains the likely requirements as executed in the corresponding study.
+HAEOS-Multimodal experiments were most likely executed using the native Windows Python backend, which is the default execution mode (thus the Windows snapshot should correspond to the correct requirements). WSL2 is also supported as an alternative backend. Consequently, [requirements-Windows-Python310.txt](https://github.com/RichardMatzko/HAEOS/blob/main/requirements-Windows-Python310.txt) contains the likely requirements as executed in the corresponding study.
 
 ### Native Windows installation (no WSL required)
 
@@ -228,7 +228,7 @@ Launch the GUI:
 ```
 or via your preferred IDE (such as Visual Studio Code).
 
-Select the `native` execution backend (the default). The experiment runner uses the same Python interpreter as the GUI.
+When the native (default) execution backend is selected, the experiment runner uses the same Python interpreter as the GUI. Alternatively, the wsl backend allows execution using a separately specified Python interpreter within WSL2.
 
 Replace original workstation-specific paths with Windows-accessible paths and configure the preprocessing root, feature sources, clinical and slide reference tables, target definitions and clinical feature sets.
 
@@ -238,17 +238,11 @@ Add an experiment to the queue and use **Validate Selected** before execution.
 
 The default `auto` device setting selects CUDA when available and CPU otherwise. An explicit `cpu` device can also be selected, although CPU execution may be substantially slower.
 
-A fresh Windows-only installation and end-to-end training run have not been validated.
-
 ### Optional WSL execution
 
 WSL is an alternative execution backend, not a prerequisite for HAEOS-Multimodal.
 
 To use WSL, select the `wsl` execution backend in the GUI. Specify the correct WSL distribution and the absolute path to the desired Python interpreter.
-
-For example, if reusing the STAMP virtual environment:
-
-`/home/<username>/pathology_pipelines/STAMP/.venv/bin/python`
 
 The selected interpreter must have the required dependencies installed. Selecting WSL alone does not activate the virtual environment.
 
