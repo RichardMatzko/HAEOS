@@ -14,7 +14,7 @@ Where STAMP is used, please also cite according to their requests.
 
 HAEOS was originally developed using native Windows Python components alongside STAMP running under Ubuntu 22.04 via WSL2. However, its Python components predominantly use cross-platform libraries and should be readily portable to native Linux environments with minor platform-specific adjustments.
 
-Please see https://github.com/RichardMatzko/HAEOS/Hierarchy_Overview.txt for the intended directory structure of HAEOS.
+Please see [https://github.com/RichardMatzko/HAEOS/Hierarchy_Overview.txt](https://github.com/RichardMatzko/HAEOS/blob/main/Hierarchy_Overview.txt) for the intended directory structure of HAEOS.
 
 Note that HAEOS_Multimodal_v1_2_3 operates independently of HAEOS_For_STAMP for training on extracted features (which can be performed via STAMP), and optionally fused with structured data.
 
@@ -23,9 +23,9 @@ HAEOS_For_STAMP directory requires the installation of STAMP (https://github.com
 A simplified operational process is as follows assuming your dataset is configured as per STAMP documentation as demonstrated in https://github.com/RichardMatzko/HAEOS/tree/main/HAEOS_For_STAMP/pathology_pipelines/data/DLBCL-Morphology_v1_FINAL and with STAMP in the location of the STAMP folder in HAEOS:
 
 - Create feature extraction configurations via HAEOS-GUI-Preprocessing_2.py.
-- Extract features by running run_all_pending_preprocessing.sh within the STAMP environment (depending on how many extraction configurations your choose and dataset size, this can take anywhere from minutes to weeks, and future iterations can consider parallelizing this process, although the process is expected to be fully resumable if cancelled).
+- Extract features by running run_all_pending_preprocessing.sh within the STAMP environment (depending on how many extraction configurations your choose and dataset size, this can take anywhere from minutes to weeks, and future iterations can consider parallelizing this process, although the process is resumable).
 - Design your AI experiments and create the configuration files via HAEOS-GUI_26.py.
-- Run all AI experimental configurations by running run_all_pending_experiments.sh in the STAMP environment (again, completion time will be variable depending on how many configurations were created, and parallelization may be desirable here in the future, however the process is expected to be fully resumable if cancelled).
+- Run all AI experimental configurations by running run_all_pending_experiments.sh in the STAMP environment (again, completion time will be variable depending on how many configurations were created, and parallelization may be desirable here in the future, incomplete experiments will be rerun if previously cancelled or failed).
 - View the outcomes of the experiments by either navigating the output directories (note that in the future more parsimonious and shorter directory hierarchies could be considered) or by refreshing the experimental results panel of HAEOS-GUI_26.py.
 
 **Note:** Several HAEOS directories begin with a dot (`.`) and are therefore hidden by default on Linux and macOS. Ensure that hidden directories are visible when navigating or copying the repository structure. Use `ls -a` to display hidden directories in a Linux terminal. The original directory names should be retained to preserve compatibility with the supplied scripts. Naturally, you may wish to adapt this folder naming convention on your own installation.
@@ -78,7 +78,7 @@ Two recovered Python environment snapshots are provided:
 - [requirements-Windows-Python310.txt](https://github.com/RichardMatzko/HAEOS/blob/main/requirements-Windows-Python310.txt): Native Windows Python 3.10 environment for GUI and utility scripts.
 - [requirements-STAMP-WSL.txt](https://github.com/RichardMatzko/HAEOS/blob/main/requirements-STAMP-WSL.txt): STAMP virtual environment under WSL2, including foundation model dependencies and Git revisions.
 
-These snapshots are preserved as recovered, rather than presented as minimal installation specifications.
+These snapshots are preserved as recovered, rather than presented as minimal installation specifications or verified per-experiment lockfiles. A fresh installation has not been validated.
 
 ## HAEOS for STAMP
 
@@ -134,13 +134,7 @@ See [Hierarchy_Overview.txt](https://github.com/RichardMatzko/HAEOS/blob/main/Hi
 
 ### Configuration generation
 
-For configuration generation in `HAEOS-GUI_26.py`, provide a suitable base STAMP YAML through the Template YAML field.
-
-By default, the GUI looks for `template.yaml` alongside the script in `.experiments/`.
-
-The original template was not recovered. Consult the documentation for the checked-out STAMP revision to generate a default configuration, or select an existing valid STAMP configuration.
-
-The modelling GUI requires a valid base STAMP YAML configuration. By default, it looks for `template.yaml` alongside `HAEOS-GUI_26.py` in `.experiments/`.
+The modelling GUI (`HAEOS-GUI_26.py`) requires a valid base STAMP YAML configuration. By default, it looks for `template.yaml` alongside the script in `.experiments/`.
 
 Generate a default template from the STAMP root directory using:
 
@@ -148,7 +142,7 @@ Generate a default template from the STAMP root directory using:
 stamp --config .experiments/template.yaml init
 ```
 
-Alternatively, select an existing compatible STAMP configuration through the GUI. Generated experiment configurations are independent of the template at execution time.
+Alternatively, select an existing compatible STAMP configuration through the GUI.
 
 HAEOS-GUI generates experiment-specific YAML configuration files by modifying, adding or removing parameters from a base STAMP configuration while retaining unaffected settings. Once generated, these configuration files do not require the original template at execution time.
 
@@ -208,7 +202,7 @@ The following core dependencies were identified from the source code and are inc
 
 Python with Tkinter is required for the GUI.
 
-HAEOS-Multimodal experiments were most likely executed using the native Windows Python backend, which is the default execution mode (thus the Windows snapshot should correspond to the correct requirements). WSL2 is also supported as an alternative backend. Consequently, [requirements-Windows-Python310.txt](https://github.com/RichardMatzko/HAEOS/blob/main/requirements-Windows-Python310.txt) contains the likely requirements as executed in the corresponding study.
+HAEOS-Multimodal experiments were most likely executed using the native Windows Python backend, which is the default execution mode. The recovered Windows environment ([requirements-Windows-Python310.txt](https://github.com/RichardMatzko/HAEOS/blob/main/requirements-Windows-Python310.txt)) provides a reference for reconstructing this execution environment. WSL2 is also supported as an alternative backend and the versions under Windows snapshot should be prioritized on first installation.
 
 ### Native Windows installation (no WSL required)
 
@@ -252,7 +246,7 @@ WSL is an alternative execution backend, not a prerequisite for HAEOS-Multimodal
 
 To use WSL, select the `wsl` execution backend in the GUI. Specify the correct WSL distribution and the absolute path to the desired Python interpreter.
 
-Specify a Python interpreter within an environment containing the required HAEOS-Multimodal dependencies
+The specified Python environment must contain the required HAEOS-Multimodal dependencies. The Windows GUI also requires its own dependencies locally.
 
 Example clinical feature sets are provided in:
 
