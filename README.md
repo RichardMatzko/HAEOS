@@ -1,10 +1,10 @@
 # HAEOS
 
-Histopathology AI Experiment Orchestration System (HAEOS) with GUI components for combinatorial STAMP-based experimentation on Whole Slide Images via configuration file automation and execution Bash scripts, along with a standalone multimodal clinical-image HAEOS-Multimodal platform.
+Histopathology AI Experiment Orchestration System (HAEOS) with GUI components for combinatorial STAMP-based experimentation on Whole Slide Images via configuration file automation and execution Bash scripts, along with a standalone multimodal clinical-image HAEOS-Multimodal platform. HAEOS was developed for research use, and is not validated for clinical deployment. Those wishing to explore validation routes through regulatory authorization can begin by evaluating our associated review on the matter at https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1863382/full.
 
 ## Installation and requirements
 
-HAEOS comprises a GUI-supported orchestration layer for STAMP and HAEOS-Multimodal (v1.2.3), a standalone downstream image–clinical modelling solution. HAEOS was developed for research use, not clinical deployment.
+HAEOS comprises a GUI-supported orchestration layer for STAMP and HAEOS-Multimodal (v1.2.3), a standalone downstream image–clinical modelling solution.
 
 ### Recorded environments
 
