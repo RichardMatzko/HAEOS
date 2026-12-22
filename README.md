@@ -1,6 +1,43 @@
 # HAEOS
 
-Histopathology AI Experiment Orchestration System (HAEOS) with GUI components for combinatorial STAMP-based experimentation on Whole Slide Images via configuration file automation and execution Bash scripts, along with a standalone multimodal clinical-image HAEOS-Multimodal platform. HAEOS was developed for research use, and is not validated for clinical deployment. Those wishing to explore validation routes through regulatory authorization can begin by evaluating our associated review on the matter at https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1863382/full.
+Histopathology AI Experiment Orchestration System (HAEOS) with GUI components for combinatorial STAMP-based experimentation on Whole Slide Images via configuration file automation and execution Bash scripts, along with a standalone multimodal clinical-image HAEOS-Multimodal platform. HAEOS was developed for research use, and is not validated for clinical deployment. Those wishing to explore validation routes through regulatory authorization can begin by evaluating our associated review on the matter at [https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1863382/full](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1863382/full).
+
+## Software components and platform compatibility
+
+HAEOS was originally developed using native Windows Python components alongside STAMP running under Ubuntu 22.04 via WSL2. However, its Python components predominantly use cross-platform libraries and should be readily portable to native Linux environments with minor platform-specific adjustments. Native Linux GUI operation has not been formally validated.
+
+### HAEOS orchestration and data preparation
+
+| Script | Purpose |
+| --- | --- |
+| `HAEOS-GUI-Preprocessing_2.py` | Feature extraction configuration GUI |
+| `HAEOS-GUI_26.py` | Experiment configuration, orchestration and results inspection GUI |
+| `FINAL_FEATURE_ENGINEERING_4.py` | Clinical data preparation and target engineering for the DLBCL-Morphology case study |
+
+These scripts were originally used with native Windows Python. Linux portability primarily requires adjustment of default directory paths, directory-opening commands and, where applicable, OpenSlide library configuration.
+
+### STAMP execution
+
+| Script | Purpose |
+| --- | --- |
+| `run_all_pending_preprocessing.sh` | Batch feature extraction and feature encoding |
+| `run_all_pending_experiments.sh` | Batch modelling and statistical evaluation |
+| `run_all_pending_heatmap_configs.sh` | Batch heatmap generation |
+
+These Bash scripts operate within the STAMP environment and can be used in WSL2 or a native Linux environment with an appropriately configured STAMP installation.
+
+### HAEOS-Multimodal
+
+| Script | Purpose |
+| --- | --- |
+| `HAEOS_Multimodal_GUI.py` | Experiment configuration and orchestration GUI |
+| `Module_Multimodal_Config.py` | Configuration and project management |
+| `Module_Multimodal_Data.py` | Data loading, cohort construction and clinical feature preprocessing |
+| `Module_Multimodal_Models.py` | Neural network and feature fusion architectures |
+| `Module_Multimodal_Reporting.py` | Performance evaluation and results aggregation |
+| `Module_Multimodal_Runner.py` | Model training and experiment execution |
+
+HAEOS-Multimodal is independent of STAMP for downstream modelling and supports both native and WSL execution backends. Native Windows execution does not require WSL2.
 
 ## Installation and requirements
 
@@ -12,14 +49,14 @@ The original experimental workstation used Windows, Ubuntu 22.04 via Windows Sub
 
 Two recovered Python environment snapshots are provided:
 
-- [requirements-Windows-Python310.txt](requirements-Windows-Python310.txt): Native Windows Python 3.10 environment for GUI and utility scripts.
-- [requirements-STAMP-WSL.txt](requirements-STAMP-WSL.txt): STAMP virtual environment under WSL2, including foundation model dependencies and Git revisions.
+- [requirements-Windows-Python310.txt](https://github.com/RichardMatzko/HAEOS/blob/main/requirements-Windows-Python310.txt): Native Windows Python 3.10 environment for GUI and utility scripts.
+- [requirements-STAMP-WSL.txt](https://github.com/RichardMatzko/HAEOS/blob/main/requirements-STAMP-WSL.txt): STAMP virtual environment under WSL2, including foundation model dependencies and Git revisions.
 
 These snapshots are preserved as recovered, rather than presented as minimal installation specifications or verified lockfiles for every experiment. The exact WSL Python version, NVIDIA driver version and historical multimodal execution backend have not been established. A fresh installation has not been validated.
 
 ## HAEOS for STAMP
 
-The native Windows GUI components require Python with Tkinter, PyYAML, and, for results inspection, pandas and Matplotlib. OpenSlide Python and the native OpenSlide libraries support slide metadata inspection in the preprocessing GUI. The feature engineering script uses pandas. STAMP itself is not imported by these GUIs.
+The native Windows GUI components require Python with Tkinter and PyYAML. The modelling GUI also requires pandas and optionally uses Matplotlib for results visualization. OpenSlide Python and the native OpenSlide libraries support slide metadata inspection in the preprocessing GUI. The feature engineering script uses pandas. STAMP itself is not imported by these GUIs.
 
 Relevant package versions in the Windows snapshot:
 
@@ -68,7 +105,7 @@ Including its hidden subdirectories, into:
 
 The accompanying `data/` hierarchy illustrates the expected dataset layout. Supply the relevant data and adjust paths to match the local installation.
 
-See [Hierarchy_Overview.txt](Hierarchy_Overview.txt) for additional information.
+See [Hierarchy_Overview.txt](https://github.com/RichardMatzko/HAEOS/blob/main/Hierarchy_Overview.txt) for additional information.
 
 ### Configuration generation
 
@@ -197,7 +234,7 @@ The Windows GUI also imports the multimodal data module and therefore requires i
 
 Example clinical feature sets are provided in:
 
-[Example_Feature_Sets/Feature_Sets.txt](HAEOS_Multimodal_v1_2_3/Example_Feature_Sets/Feature_Sets.txt)
+[Example_Feature_Sets/Feature_Sets.txt](https://github.com/RichardMatzko/HAEOS/blob/main/HAEOS_Multimodal_v1_2_3/Example_Feature_Sets/Feature_Sets.txt)
 
 ## Data and reproducibility
 
@@ -205,6 +242,8 @@ The DLBCL-Morphology dataset used in the associated study is available from [The
 
 The manuscript and its supplementary materials provide the experimental methodology and reported results.
 
-Data and foundation model weights should be obtained under their respective access and licensing terms. The repository software licence does not replace third-party data or model licences.# Licence
+Data and foundation model weights should be obtained under their respective access and licensing terms. The repository software licence does not replace third-party data or model licences.
 
-HAEOS is distributed under the [MIT Licence](LICENSE).
+## Licence
+
+HAEOS is distributed under the [MIT Licence](https://github.com/RichardMatzko/HAEOS/blob/main/LICENSE).
