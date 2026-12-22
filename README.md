@@ -252,7 +252,7 @@ Example clinical feature sets are provided in:
 
 ## Data and reproducibility
 
-The DLBCL-Morphology dataset used in the associated study is available from [The Cancer Imaging Archive](https://www.cancerimagingarchive.net/).
+The DLBCL-Morphology dataset used in the associated study is available from [The Cancer Imaging Archive](https://www.cancerimagingarchive.net/), specifically at https://www.cancerimagingarchive.net/collection/dlbcl-morphology/.
 
 The manuscript and its supplementary materials provide the experimental methodology and reported results.
 
