@@ -4,7 +4,7 @@ Histopathology AI Experiment Orchestration System (HAEOS) with GUI components fo
 
 ## Software components and platform compatibility
 
-HAEOS was originally developed using native Windows Python components alongside STAMP running under Ubuntu 22.04 via WSL2. However, its Python components predominantly use cross-platform libraries and should be readily portable to native Linux environments with minor platform-specific adjustments. Native Linux GUI operation has not been formally validated.
+HAEOS was originally developed using native Windows Python components alongside STAMP running under Ubuntu 22.04 via WSL2. However, its Python components predominantly use cross-platform libraries and should be readily portable to native Linux environments with minor platform-specific adjustments.
 
 ### HAEOS orchestration and data preparation
 
