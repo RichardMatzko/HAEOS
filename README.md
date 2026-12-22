@@ -104,6 +104,7 @@ git clone https://github.com/KatherLab/STAMP.git
 cd STAMP
 git checkout 61ce63c99c05232e918b9f2b1b1dd9e22d91a663
 ```
+Clone STAMP into a separate, empty directory. After installing STAMP, copy the accompanying .experiments directory into the root of the cloned STAMP repository. Subsequently, retain the original directory names and hierarchy as outlined in this HAEOS GitHub.
 
 Consult the checked-out STAMP documentation to create and install the virtual environment with appropriate Python, GPU drivers and system libraries.
 
