@@ -263,3 +263,11 @@ Data and foundation model weights should be obtained under their respective acce
 ## Licence
 
 HAEOS is distributed under the [MIT Licence](https://github.com/RichardMatzko/HAEOS/blob/main/LICENSE).
+
+The supplied `clinical_for_stamp.csv` and `slides_for_stamp.csv` files are derived from the DLBCL-Morphology dataset, with modifications for feature engineering and compatibility with STAMP.
+
+These data files are subject to the original dataset's [CC BY-NC 4.0 licence](https://creativecommons.org/licenses/by-nc/4.0/) and [TCIA Data Usage Policies and Restrictions](https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/), rather than the MIT software licence.
+
+Source dataset: Fernandez-Pol et al. (2022), DLBCL-Morphology, Version 1, The Cancer Imaging Archive. https://doi.org/10.7937/NVA3-N783
+
+Please use the full dataset citation provided on the original TCIA collection page.
