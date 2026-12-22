@@ -6,7 +6,7 @@ Histopathology AI Experiment Orchestration System (HAEOS) with GUI components fo
 
 HAEOS was originally developed using native Windows Python components alongside STAMP running under Ubuntu 22.04 via WSL2. However, its Python components predominantly use cross-platform libraries and should be readily portable to native Linux environments with minor platform-specific adjustments.
 
-Please see https://github.com/RichardMatzko/HAEOS/Hierarchy_Overview.txt for the intended directory structure of HAEOS.
+Please see https://github.com/RichardMatzko/HAEOS/Hierarchy_Overview.txt for the intended directory structure of HAEOS. Note that HAEOS_Multimodal_v1_2_3 operates independently of HAEOS_For_STAMP for training on extracted features (which can be performed via STAMP), and optionally fused with structured data.
 
 **Note:** Several HAEOS directories begin with a dot (`.`) and are therefore hidden by default on Linux and macOS. Ensure that hidden directories are visible when navigating or copying the repository structure. Use `ls -a` to display hidden directories in a Linux terminal. The original directory names should be retained to preserve compatibility with the supplied scripts. Naturally, you may wish to adapt this folder naming convention on your own installation.
 
