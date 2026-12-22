@@ -244,9 +244,7 @@ WSL is an alternative execution backend, not a prerequisite for HAEOS-Multimodal
 
 To use WSL, select the `wsl` execution backend in the GUI. Specify the correct WSL distribution and the absolute path to the desired Python interpreter.
 
-The selected interpreter must have the required dependencies installed. Selecting WSL alone does not activate the virtual environment.
-
-The Windows GUI also imports the multimodal data module and therefore requires its dependencies locally, even when the experiment runner uses WSL.
+Specify a Python interpreter within an environment containing the required HAEOS-Multimodal dependencies
 
 Example clinical feature sets are provided in:
 
