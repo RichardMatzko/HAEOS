@@ -91,7 +91,7 @@ HAEOS uses STAMP without direct modification.
 
 The STAMP Git revision identified in the recovered WSL environment is:
 
-[61ce63c99c05232e918b9f2b1b1dd9e22d91a663](https://github.com/KatherLab/STAMP/commit/61ce63c99c05232e918b9f2b1b1dd9e22d91a663)
+[61ce63c99c05232e918b9f2b1b1dd9e22d91a663](https://github.com/KatherLab/STAMP/tree/61ce63c99c05232e918b9f2b1b1dd9e22d91a663)
 
 Install [STAMP](https://github.com/KatherLab/STAMP) using the installation instructions corresponding to this revision.
 
