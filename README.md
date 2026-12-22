@@ -132,15 +132,17 @@ By default, the GUI looks for `template.yaml` alongside the script in `.experime
 
 The original template was not recovered. Consult the documentation for the checked-out STAMP revision to generate a default configuration, or select an existing valid STAMP configuration.
 
-Where the STAMP `init` command is supported, the following may be used:
+The modelling GUI requires a valid base STAMP YAML configuration. By default, it looks for `template.yaml` alongside `HAEOS-GUI_26.py` in `.experiments/`.
+
+Generate a default template from the STAMP root directory using:
 
 ```bash
 stamp --config .experiments/template.yaml init
 ```
 
-This command has not been tested against the recovered STAMP revision.
+Alternatively, select an existing compatible STAMP configuration through the GUI. Generated experiment configurations are independent of the template at execution time.
 
-HAEOS modifies the selected parameters while retaining other base settings. Generated experiment configurations do not require the original template at execution time.
+HAEOS-GUI generates experiment-specific YAML configuration files by modifying, adding or removing parameters from a base STAMP configuration while retaining unaffected settings. Once generated, these configuration files do not require the original template at execution time.
 
 ### GUI and experiment execution
 
