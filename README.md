@@ -108,9 +108,7 @@ Clone STAMP into a separate, empty directory. After installing STAMP, copy the a
 
 Consult the checked-out STAMP documentation to create and install the virtual environment with appropriate Python, GPU drivers and system libraries.
 
-The recovered WSL environment used PyTorch 2.7.1+cu128 and TorchVision 0.22.1+cu128. CUDA-specific wheels and compiled extensions may require additional package sources or build steps. Foundation model downloads may require access permissions.
-
-The provided environment snapshots are not guaranteed to install using a single pip command.
+The recovered WSL environment used PyTorch 2.7.1+cu128 and TorchVision 0.22.1+cu128. CUDA-specific wheels and compiled extensions may require additional package sources or build steps. Foundation model downloads for STAMP may require access permissions, some of which were obtained via HuggingFace requests.
 
 ### HAEOS directory structure
 
