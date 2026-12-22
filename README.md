@@ -70,7 +70,7 @@ Two recovered Python environment snapshots are provided:
 - [requirements-Windows-Python310.txt](https://github.com/RichardMatzko/HAEOS/blob/main/requirements-Windows-Python310.txt): Native Windows Python 3.10 environment for GUI and utility scripts.
 - [requirements-STAMP-WSL.txt](https://github.com/RichardMatzko/HAEOS/blob/main/requirements-STAMP-WSL.txt): STAMP virtual environment under WSL2, including foundation model dependencies and Git revisions.
 
-These snapshots are preserved as recovered, rather than presented as minimal installation specifications or verified lockfiles for every experiment.
+These snapshots are preserved as recovered, rather than presented as minimal installation specifications.
 
 ## HAEOS for STAMP
 
