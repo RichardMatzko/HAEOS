@@ -266,8 +266,9 @@ Potential directions for further development include:
 
 - Increased parallelization of feature extraction and AI model training.
 - Comprehensive code review, automated testing and robustness validation.
+- Further development, troubleshooting and validation of regression modelling and performance reporting.
 - Integration of risk-based prognostic modelling and censoring-aware survival loss functions.
-- Broader exploration of data modalities and multimodal fusion strategies across diseases.
+- Broader exploration of data modalities and multimodal fusion strategies across diverse disease contexts.
 
 ## Licence
 
