@@ -269,6 +269,7 @@ Potential directions for further development include:
 - Further development, troubleshooting and validation of regression modelling and performance reporting.
 - Integration of risk-based prognostic modelling and censoring-aware survival loss functions.
 - Broader exploration of data modalities and multimodal fusion strategies across diverse disease contexts.
+- Agentic assay development.
 
 ## Licence
 
