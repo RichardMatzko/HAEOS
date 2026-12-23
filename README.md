@@ -260,6 +260,15 @@ The manuscript and its supplementary materials provide the experimental methodol
 
 Data and foundation model weights should be obtained under their respective access and licensing terms. The repository software licence does not replace third-party data or model licences.
 
+## Future Directions
+
+Potential directions for further development include:
+
+- Increased parallelization of feature extraction and AI model training.
+- Comprehensive code review, automated testing and robustness validation.
+- Integration of risk-based prognostic modelling and censoring-aware survival loss functions.
+- Broader exploration of data modalities and multimodal fusion strategies across diseases.
+
 ## Licence
 
 HAEOS is distributed under the [MIT Licence](https://github.com/RichardMatzko/HAEOS/blob/main/LICENSE).
