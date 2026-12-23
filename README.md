@@ -6,7 +6,7 @@ Histopathology AI Experiment Orchestration System (HAEOS) with GUI components fo
 
 If you use HAEOS or HAEOS-Multimodal in your research, please cite the associated publication:
 
-**HAEOS: Experiment Orchestration for Multimodal and Unimodal Histopathology AI—A Diffuse Large B-Cell Lymphoma Case Study.** Frontiers in Digital Health located at https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.2010362/abstract.
+**HAEOS: Experiment Orchestration for Multimodal and Unimodal Histopathology AI—A Diffuse Large B-Cell Lymphoma Case Study.** Frontiers in Digital Health located at https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.2010362.
 
 Where STAMP is used, please also cite according to their requests.
 
